@@ -193,24 +193,24 @@ export const Hero = () => {
         as="header"
         position="relative"
         overflow="hidden"
-        bgGradient="linear(135deg, ocean.900, aqua.800)"
+        bg="linear-gradient(115deg, #092538 12%, #103e50 62%, #17666a)"
+        color="white"
         pt={{ base: "70px", md: "140px" }}
-        minH="100vh"
-        maxH="100vh"
+        minH="100svh"
         display="flex"
         alignItems="center"
       >
         <Box
           position="absolute"
           inset={0}
-          opacity={0.3}
+          opacity={0.5}
           className="parallax-bg"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=1600&q=70')",
+              "linear-gradient(90deg, #092538e6, #09253840), url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=1600&q=70')",
           }}
         />
-        <Box position="relative" zIndex={1}>
+        <Box position="relative" zIndex={1} w="full">
           <Container
             maxW="6xl"
             py={{ base: 8, md: 16 }}
@@ -358,6 +358,8 @@ export const Hero = () => {
               </Text>
               <Heading
                 as="h1"
+                letterSpacing="-0.025em"
+                textWrap="balance"
                 size={{ base: "xl", md: "2xl" }}
                 lineHeight={{ base: "1.2", md: "1.15" }}
               >
