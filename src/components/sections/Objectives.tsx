@@ -3,12 +3,9 @@ import { Box, BoxProps, Flex, Heading, SimpleGrid, Text } from "@chakra-ui/react
 import { GoogleIcon, SectionHeader } from "../ui"
 
 const cardStyles: BoxProps = {
-  bg: "white",
-  borderRadius: { base: "xl", md: "2xl" },
-  p: { base: 4, md: 6 },
-  border: "1px solid",
-  borderColor: "slate.100",
-  boxShadow: "0 24px 50px rgba(9, 34, 52, 0.06)",
+  borderTop: "1px solid",
+  borderColor: "aqua.300",
+  py: 4,
 }
 
 const objectiveKeys = [

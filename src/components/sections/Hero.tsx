@@ -100,7 +100,7 @@ export const Hero = () => {
 
             {/* Navigation Links - Desktop */}
             <HStack
-              display={{ base: "none", md: "flex" }}
+              display={{ base: "none", lg: "flex" }}
               gap={5}
               fontWeight="medium"
               fontSize="sm"
@@ -129,18 +129,20 @@ export const Hero = () => {
                 _hover={{ bg: "aqua.300" }}
                 borderRadius="pill"
                 size="sm"
-                display={{ base: "none", md: "flex" }}
+                display={{ base: "none", lg: "flex" }}
               >
                 <NextLink href="#contacts">{t("nav.contact")}</NextLink>
               </Button>
 
               {/* Burger Menu Button - Mobile */}
               <IconButton
-                display={{ base: "flex", md: "none" }}
+                display={{ base: "flex", lg: "none" }}
                 aria-label="Menu"
+                aria-expanded={mobileMenuOpen}
+                aria-controls="mobile-navigation"
                 variant="ghost"
                 color="white"
-                size="sm"
+                size="md"
                 _hover={{ bg: "whiteAlpha.200" }}
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 bg={!isScrolled && !mobileMenuOpen ? "transparent" : undefined}
@@ -153,39 +155,38 @@ export const Hero = () => {
             </HStack>
           </Flex>
         </Container>
-      </Box>
-
-      {/* Mobile Menu Dropdown - separate for backdrop blur */}
-      <Box
-        display={{ base: mobileMenuOpen ? "block" : "none", md: "none" }}
-        position="fixed"
-        top="109px"
-        left={0}
-        right={0}
-        zIndex={99}
-        bg="rgba(18, 50, 73, 0.8)"
-        backdropFilter="blur(12px)"
-      >
-        <Container maxW="6xl" px={4} py={3}>
-          <Flex gap={2} flexWrap="wrap" justify="center">
-            {navLinks.map((link) => (
-              <Button
-                key={link.id}
-                asChild
-                variant="outline"
-                borderColor="whiteAlpha.400"
-                color="white"
-                borderRadius="pill"
-                _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                size="sm"
-              >
-                <NextLink href={`#${link.id}`} onClick={closeMobileMenu}>
-                  {t(`nav.${link.key}`)}
-                </NextLink>
-              </Button>
-            ))}
-          </Flex>
-        </Container>
+        <Box
+          display={{ base: mobileMenuOpen ? "block" : "none", lg: "none" }}
+          id="mobile-navigation"
+          position="absolute"
+          top="100%"
+          left={0}
+          right={0}
+          zIndex={99}
+          bg="ocean.900"
+          backdropFilter="blur(12px)"
+        >
+          <Container maxW="6xl" px={4} py={3}>
+            <Flex gap={2} flexWrap="wrap" justify="center">
+              {navLinks.map((link) => (
+                <Button
+                  key={link.id}
+                  asChild
+                  variant="outline"
+                  borderColor="whiteAlpha.400"
+                  color="white"
+                  borderRadius="pill"
+                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
+                  size="sm"
+                >
+                  <NextLink href={`#${link.id}`} onClick={closeMobileMenu}>
+                    {t(`nav.${link.key}`)}
+                  </NextLink>
+                </Button>
+              ))}
+            </Flex>
+          </Container>
+        </Box>
       </Box>
 
       {/* Hero Section */}
@@ -195,7 +196,7 @@ export const Hero = () => {
         overflow="hidden"
         bg="linear-gradient(115deg, #092538 12%, #103e50 62%, #17666a)"
         color="white"
-        pt={{ base: "70px", md: "140px" }}
+        pt={{ base: "112px", lg: "128px" }}
         minH="100svh"
         display="flex"
         alignItems="center"
@@ -360,7 +361,7 @@ export const Hero = () => {
                 as="h1"
                 letterSpacing="-0.025em"
                 textWrap="balance"
-                size={{ base: "xl", md: "2xl" }}
+                fontSize="clamp(2rem, 4vw, 3.75rem)"
                 lineHeight={{ base: "1.2", md: "1.15" }}
               >
                 {t("hero.title")}
@@ -381,72 +382,20 @@ export const Hero = () => {
                 w="full"
                 flexWrap="wrap"
               >
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#about">{t("nav.about")}</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#objectives">{t("nav.objectives")}</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#news">{t("nav.news")}</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#partners">{t("nav.partners")}</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#outputs">{t("nav.results")}</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  borderColor="whiteAlpha.600"
-                  color="white"
-                  borderRadius="pill"
-                  _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                  size={{ base: "xs", md: "md" }}
-                >
-                  <NextLink href="#contacts">{t("nav.contacts")}</NextLink>
-                </Button>
+                {navLinks.map((link) => (
+                  <Button
+                    key={link.id}
+                    asChild
+                    variant="outline"
+                    borderColor="whiteAlpha.600"
+                    color="white"
+                    borderRadius="md"
+                    _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
+                    size="md"
+                  >
+                    <NextLink href={`#${link.id}`}>{t(`nav.${link.key}`)}</NextLink>
+                  </Button>
+                ))}
               </Flex>
             </Stack>
           </Container>

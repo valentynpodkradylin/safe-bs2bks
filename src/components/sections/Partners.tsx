@@ -10,7 +10,6 @@ const cardStyles: BoxProps = {
   p: { base: 4, md: 6 },
   border: "1px solid",
   borderColor: "slate.100",
-  boxShadow: "0 24px 50px rgba(9, 34, 52, 0.06)",
 }
 
 const partnerKeys = [
@@ -107,7 +106,7 @@ export const Partners = () => {
   return (
     <Box id="partners" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("partners.label")} title={t("partners.title")} />
-      <SimpleGrid columns={{ base: 2, lg: 3 }} gap={{ base: 3, md: 6 }}>
+      <SimpleGrid columns={{ base: 1, sm: 2, lg: 3 }} gap={{ base: 3, md: 6 }}>
         {partnerKeys.map((partner) => {
           const name = t(`partners.items.${partner.key}.name`)
           return (
@@ -119,10 +118,8 @@ export const Partners = () => {
               flexDirection="column"
               gap={{ base: 2, md: 4 }}
               cursor="pointer"
-              transition="all 0.2s"
+              transition="border-color 0.2s"
               _hover={{
-                transform: "translateY(-4px)",
-                boxShadow: "0 32px 64px rgba(9, 34, 52, 0.12)",
                 borderColor: "aqua.200",
               }}
             >
@@ -132,7 +129,7 @@ export const Partners = () => {
                 bg="slate.50"
                 borderRadius={{ base: "lg", md: "xl" }}
                 h={{ base: "70px", md: "120px" }}
-                border="1px dashed"
+                border="1px solid"
                 borderColor="slate.100"
                 overflow="hidden"
                 px={{ base: 2, md: 4 }}

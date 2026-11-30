@@ -25,7 +25,7 @@ export const Outputs = () => {
     <Box id="outputs" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("outputs.label")} title={t("outputs.title")} />
       <SimpleGrid
-        columns={{ base: 2, md: 3, lg: 5 }}
+        columns={{ base: 1, sm: 2, md: 3, xl: 5 }}
         gap={{ base: 3, md: 4 }}
         alignItems="start"
       >
@@ -33,6 +33,8 @@ export const Outputs = () => {
           const isExpanded = expanded === item.key;
           return (
             <Flex
+              as="button"
+              aria-expanded={isExpanded}
               key={item.key}
               bg="white"
               borderRadius="xl"
@@ -45,18 +47,18 @@ export const Outputs = () => {
                   : "0 8px 24px rgba(9, 34, 52, 0.04)"
               }
               direction="column"
-              align="center"
-              textAlign="center"
+              align="flex-start"
+              textAlign="left"
               gap={2}
               cursor="pointer"
               onClick={() => toggleExpand(item.key)}
               transition="all 0.2s"
               _hover={{
                 borderColor: "aqua.200",
-                transform: "translateY(-2px)",
               }}
             >
               <Box
+                as="span"
                 w={{ base: 10, md: 12 }}
                 h={{ base: 10, md: 12 }}
                 borderRadius="lg"
@@ -73,19 +75,16 @@ export const Outputs = () => {
                 />
               </Box>
               <Text
+                as="span"
                 fontWeight="semibold"
                 fontSize={{ base: "xs", md: "sm" }}
                 color="ocean.900"
               >
                 {t(`outputs.items.${item.key}.title`)}
               </Text>
-              <Box
-                overflow="hidden"
-                maxH={isExpanded ? "200px" : "0"}
-                opacity={isExpanded ? 1 : 0}
-                transition="all 0.3s ease"
-              >
+              <Box as="span" hidden={!isExpanded}>
                 <Text
+                  as="span"
                   fontSize={{ base: "xs", md: "sm" }}
                   color="slate.600"
                   pt={1}
