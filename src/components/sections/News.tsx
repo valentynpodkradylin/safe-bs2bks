@@ -1,4 +1,6 @@
 import Image from "next/image"
+import Link from "next/link"
+import { events } from "@/data/events"
 import { useTranslation } from "next-i18next"
 import { Box, BoxProps, Flex, Heading, SimpleGrid, Text } from "@chakra-ui/react"
 import { SectionHeader } from "../ui"
@@ -21,7 +23,21 @@ export const News = () => {
 
   return (
     <Box as="section" id="news" mb={{ base: 10, md: 24 }}>
-      <SectionHeader label={t("news.label")} title={t("news.title")} />
+      <SectionHeader label={t("news.label")} title={t("news.latest")} />
+      <SimpleGrid columns={{ base: 1, md: 2 }} gap={6} mb={12}>
+        {events.map(({ slug, photos }) => (
+          <Box as="article" key={slug} {...cardStyles}>
+            <Link href={`/news/${slug}`}>
+              <Box position="relative" aspectRatio={2} overflow="hidden" borderRadius="md">
+                <Image src={`/news/${slug}/${photos[0]}.webp`} alt="" fill sizes="(max-width: 768px) 100vw, 540px" style={{ objectFit: "cover" }} />
+              </Box>
+              <Text mt={4} mb={2} fontSize="sm" color="aqua.700">{t(`news.${slug}.date`)}</Text>
+              <Heading as="h3" size="lg" _hover={{ textDecoration: "underline" }}>{t(`news.${slug}.title`)}</Heading>
+            </Link>
+          </Box>
+        ))}
+      </SimpleGrid>
+      <Heading as="h3" mb={6}>{t("news.title")}</Heading>
       <SimpleGrid columns={{ base: 1, lg: 3 }} gap={{ base: 8, lg: 6 }}>
         {newsItems.map((item) => (
           <Box as="article" key={item.key} {...cardStyles} display={{ sm: "grid", lg: "block" }} gridTemplateColumns="2fr 3fr" gap={5}>

@@ -152,6 +152,19 @@
     "description": "SAFE Actions for Environment - Baltic Solutions to the Black Sea"
   },
   "news": {
+    "latest": "Latest news",
+    "gallery": "Photos from the event",
+    "album": "Download all {{count}} photos (ZIP, {{size}} MB)",
+    "copenhagen-dialogue": {
+      "title": "From Copenhagen to International Cooperation: SAFE-BS2BKS at the High-Level Dialogue on the Environmental Impacts of the War in Ukraine",
+      "date": "25 November 2026",
+      "lead": "On 25 November 2026, Copenhagen, Denmark, hosted the high-level international discussion “Environmental and Humanitarian Impacts of the War in Ukraine: Black Sea Perspectives and European Implications”."
+    },
+    "muni-risk-workshop": {
+      "title": "SAFE-BS2BKS at the MUNI-RISK Workshop: Strengthening Baltic–Black Sea Scientific Cooperation",
+      "date": "23–24 November 2026",
+      "lead": "On 23–24 November 2026, the MUNI-RISK international workshop took place at Aarhus University’s Risø campus in Roskilde, Denmark, bringing together scientists, experts and representatives of European research institutions and international organisations."
+    },
     "label": "Project News",
     "title": "International Conference in Stockholm: integrating Ukrainian experience.",
     "items": {
