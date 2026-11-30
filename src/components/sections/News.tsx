@@ -26,13 +26,15 @@ export const News = () => {
       <SectionHeader label={t("news.label")} title={t("news.latest")} />
       <SimpleGrid columns={{ base: 1, md: 2 }} gap={6} mb={12}>
         {events.map(({ slug, photos }) => (
-          <Box as="article" key={slug} {...cardStyles}>
+          <Box as="article" key={slug} bg="white" border="1px solid" borderColor="slate.200" borderRadius="md" overflow="hidden">
             <Link href={`/news/${slug}`}>
-              <Box position="relative" aspectRatio={2} overflow="hidden" borderRadius="md">
+              <Box position="relative" aspectRatio={1.9} overflow="hidden">
                 <Image src={`/news/${slug}/${photos[0]}.webp`} alt="" fill sizes="(max-width: 768px) 100vw, 540px" style={{ objectFit: "cover" }} />
               </Box>
-              <Text mt={4} mb={2} fontSize="sm" color="aqua.700">{t(`news.${slug}.date`)}</Text>
-              <Heading as="h3" size="lg" _hover={{ textDecoration: "underline" }}>{t(`news.${slug}.title`)}</Heading>
+              <Box p={{ base: 4, md: 6 }}>
+                <Text mb={2} fontSize="sm" fontWeight="bold" color="aqua.700">{t(`news.${slug}.date`)}</Text>
+                <Heading as="h3" size="xl" letterSpacing="-0.025em" _hover={{ textDecoration: "underline" }}>{t(`news.${slug}.title`)}</Heading>
+              </Box>
             </Link>
           </Box>
         ))}

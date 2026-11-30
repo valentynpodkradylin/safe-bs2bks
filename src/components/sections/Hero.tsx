@@ -11,7 +11,7 @@ import {
   HStack,
   IconButton,
   Link,
-  Stack,
+
   Text,
 } from "@chakra-ui/react";
 import { GoogleIcon, LanguageSwitcher } from "../ui";
@@ -29,6 +29,9 @@ export const Hero = () => {
   const { t } = useTranslation("common");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const title = t("hero.title");
+  const firstWord = title.split(" ")[0];
 
   const closeMobileMenu = () => setMobileMenuOpen(false);
 
@@ -189,215 +192,27 @@ export const Hero = () => {
         </Box>
       </Box>
 
-      {/* Hero Section */}
-      <Box
-        as="header"
-        position="relative"
-        overflow="hidden"
-        bg="linear-gradient(115deg, #092538 12%, #103e50 62%, #17666a)"
-        color="white"
-        pt={{ base: "112px", lg: "128px" }}
-        minH="100svh"
-        display="flex"
-        alignItems="center"
-      >
-        <Box
-          position="absolute"
-          inset={0}
-          opacity={0.5}
-          className="parallax-bg"
-          style={{
-            backgroundImage:
-              "linear-gradient(90deg, #092538e6, #09253840), url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=1600&q=70')",
-          }}
-        />
-        <Box position="relative" zIndex={1} w="full">
-          <Container
-            maxW="6xl"
-            py={{ base: 8, md: 16 }}
-            px={{ base: 4, md: 6 }}
-          >
-            {/* Hero Content */}
-            <Stack
-              gap={{ base: 4, md: 6 }}
-              maxW="4xl"
-              pb={{ base: 8, md: 20 }}
-              textAlign={{ base: "center", md: "left" }}
-              align={{ base: "center", md: "flex-start" }}
-            >
-              <Stack gap={4} mb={4} w="full" align={{ base: "center", md: "flex-start" }}>
-                <Box
-                  display={{ base: "flex", md: "none" }}
-                  bg="rgba(255, 255, 255, 0.88)"
-                  border="1px solid"
-                  borderColor="whiteAlpha.700"
-                  backdropFilter="blur(24px)"
-                  borderRadius="2xl"
-                  px={{ base: 5, sm: 6 }}
-                  py={{ base: 4, sm: 5 }}
-                  boxShadow="0 12px 28px rgba(0, 0, 0, 0.28)"
-                >
-                  <Image
-                    src="/logos/safe-bs2bks-logo.png"
-                    alt="SAFE-BS2BKS logo"
-                    width={220}
-                    height={76}
-                    style={{
-                      height: "auto",
-                      width: "auto",
-                      maxWidth: "100%",
-                      filter:
-                        "contrast(1.12) saturate(1.12) drop-shadow(0 2px 6px rgba(0,0,0,0.2))",
-                    }}
-                  />
-                </Box>
-
-                <Stack
-                  direction={{ base: "column", md: "row" }}
-                  align="center"
-                  justify={{ base: "center", md: "flex-start" }}
-                  gap={{ base: 3, md: 4 }}
-                  w="full"
-                >
-                  <Box
-                    display={{ base: "none", md: "flex" }}
-                    bg="rgba(255, 255, 255, 0.88)"
-                    border="1px solid"
-                    borderColor="whiteAlpha.700"
-                    backdropFilter="blur(24px)"
-                    borderRadius="2xl"
-                    px={5}
-                    py={4}
-                    boxShadow="0 12px 28px rgba(0, 0, 0, 0.28)"
-                  >
-                    <Image
-                      src="/logos/safe-bs2bks-logo.png"
-                      alt="SAFE-BS2BKS logo"
-                      width={220}
-                      height={76}
-                      style={{
-                        height: "auto",
-                        width: "auto",
-                        maxWidth: "100%",
-                        filter:
-                          "contrast(1.12) saturate(1.12) drop-shadow(0 2px 6px rgba(0,0,0,0.2))",
-                      }}
-                    />
-                  </Box>
-
-                  <Box
-                    display={{ base: "none", md: "block" }}
-                    w="1px"
-                    h="56px"
-                    bgGradient="linear(to-b, transparent, whiteAlpha.700, transparent)"
-                  />
-
-                  <HStack
-                    gap={{ base: 2, md: 4 }}
-                    flexWrap={{ base: "nowrap", md: "wrap" }}
-                    justify="center"
-                    w="full"
-                  >
-                    <Box
-                      bg="rgba(255, 255, 255, 0.12)"
-                      border="1px solid"
-                      borderColor="whiteAlpha.300"
-                      backdropFilter="blur(24px)"
-                      borderRadius="2xl"
-                      px={{ base: 3, md: 5 }}
-                      py={{ base: 3, md: 4 }}
-                      boxShadow="0 12px 28px rgba(0, 0, 0, 0.2)"
-                      w={{ base: "50%", md: "auto" }}
-                      maxW={{ base: "170px", md: "none" }}
-                    >
-                      <Image
-                        src="/logos/cbss-logo.png"
-                        alt="BALTIC Sea States logo"
-                        width={180}
-                        height={60}
-                        style={{ height: "auto", width: "100%", maxWidth: "100%" }}
-                      />
-                    </Box>
-
-                    <Box
-                      display={{ base: "none", md: "block" }}
-                      w="1px"
-                      h="40px"
-                      bgGradient="linear(to-b, transparent, whiteAlpha.700, transparent)"
-                    />
-
-                    <Box
-                      bg="rgba(255, 255, 255, 0.12)"
-                      border="1px solid"
-                      borderColor="whiteAlpha.300"
-                      backdropFilter="blur(24px)"
-                      borderRadius="2xl"
-                      px={{ base: 3, md: 5 }}
-                      py={{ base: 3, md: 4 }}
-                      boxShadow="0 12px 28px rgba(0, 0, 0, 0.2)"
-                      w={{ base: "50%", md: "auto" }}
-                      maxW={{ base: "170px", md: "none" }}
-                    >
-                      <Image
-                        src="/logos/project-support-facility-logo.png"
-                        alt="Project Support Facility logo"
-                        width={180}
-                        height={60}
-                        style={{ height: "auto", width: "100%", maxWidth: "100%" }}
-                      />
-                    </Box>
-                  </HStack>
-                </Stack>
-              </Stack>
-              <Text
-                fontSize={{ base: "xs", md: "sm" }}
-                textTransform="uppercase"
-                letterSpacing={{ base: "0.2em", md: "0.3em" }}
-                color="aqua.200"
-              >
-                {t("hero.subtitle")}
-              </Text>
-              <Heading
-                as="h1"
-                letterSpacing="-0.025em"
-                textWrap="balance"
-                fontSize="clamp(2rem, 4vw, 3.75rem)"
-                lineHeight={{ base: "1.2", md: "1.15" }}
-              >
-                {t("hero.title")}
-              </Heading>
-              <Text
-                fontSize={{ base: "md", md: "xl" }}
-                color="whiteAlpha.900"
-                maxW="3xl"
-              >
-                {t("hero.description")}
-              </Text>
-
-              {/* CTA Buttons */}
-              <Flex
-                gap={2}
-                pt={2}
-                justify={{ base: "center", md: "flex-start" }}
-                w="full"
-                flexWrap="wrap"
-              >
-                {navLinks.map((link) => (
-                  <Button
-                    key={link.id}
-                    asChild
-                    variant="outline"
-                    borderColor="whiteAlpha.600"
-                    color="white"
-                    borderRadius="md"
-                    _hover={{ bg: "whiteAlpha.200", borderColor: "white" }}
-                    size="md"
-                  >
-                    <NextLink href={`#${link.id}`}>{t(`nav.${link.key}`)}</NextLink>
-                  </Button>
-                ))}
-              </Flex>
-            </Stack>
+      <Box as="header" className="sea-cover">
+        <Image src="/sea-cover.webp" alt="" fill priority sizes="100vw" className="sea-cover-photo" />
+        <Container maxW="6xl" className="sea-cover-inner">
+          <Text className="sea-kicker">{t("hero.subtitle")}</Text>
+          <Heading as="h1" className="sea-title">
+            <em>{firstWord}</em>{title.slice(firstWord.length)}
+          </Heading>
+          <Text className="sea-intro">{t("hero.description")}</Text>
+          <Flex gap={2} flexWrap="wrap" mt={6}>
+            {navLinks.map(link => (
+              <NextLink key={link.id} className="sea-link" href={`#${link.id}`}>
+                {t(`nav.${link.key}`)}
+              </NextLink>
+            ))}
+          </Flex>
+        </Container>
+        <Box className="sea-partners">
+          <Container maxW="6xl" className="sea-partner-row">
+            <Image src="/logos/safe-bs2bks-logo.png" alt="SAFE-BS2BKS logo" width={92} height={92} />
+            <Image src="/logos/cbss-logo.png" alt="BALTIC Sea States logo" width={88} height={76} />
+            <Image src="/logos/project-support-facility-logo.png" alt="Project Support Facility logo" width={96} height={96} />
           </Container>
         </Box>
       </Box>

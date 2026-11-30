@@ -39,15 +39,18 @@ export default function NewsArticle({ event, locale }: Props) {
           <LanguageSwitcher />
         </Flex>
       </Box>
-      <Box as="main" bg="slate.50" color="slate.900">
+      <Box as="main" bg="#fafbf8" color="slate.900">
         <Container as="article" maxW="5xl" py={{ base: 8, md: 16 }}>
-          <Stack maxW="72ch" mx="auto" gap={5} lineHeight="1.7">
+          <Stack maxW="68ch" mx="auto" gap={5} lineHeight="1.75" fontSize={{ base: "md", md: "lg" }}>
             <Text fontWeight="semibold" color="aqua.700">{t(`news.${slug}.date`)}</Text>
-            <Heading as="h1" size={{ base: "2xl", md: "4xl" }}>{title}</Heading>
-            <Text fontSize="lg">{lead}</Text>
+            <Heading as="h1" fontFamily="Georgia, serif" fontWeight="normal" fontSize="clamp(2.2rem, 4.8vw, 4.4rem)" letterSpacing="-0.035em" lineHeight="1.06" textWrap="balance">{title}</Heading>
+            <Text fontSize={{ base: "lg", md: "xl" }} fontWeight="medium" borderInlineStart="3px solid" borderColor="aqua.600" ps={4} my={2}>{lead}</Text>
             {paragraphs.map((block, i) => typeof block === "string" ? <Text key={i}>{block}</Text> : (
-              <Box as="ul" key={i} ps={6} listStyleType="disc">
-                {block.map(item => <Box as="li" key={item} mb={2}>{item}</Box>)}
+              <Box as="ul" key={i} ps={8} pe={4} py={3} bg="#edf4f0" listStyleType="disc">
+                {block.map(item => {
+                  const separator = item.indexOf(" — ")
+                  return <Box as="li" key={item} my={2}>{separator < 0 ? item : <><strong>{item.slice(0, separator)}</strong>{item.slice(separator)}</>}</Box>
+                })}
               </Box>
             ))}
           </Stack>

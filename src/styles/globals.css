@@ -19,3 +19,117 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
 }
+
+::selection {
+  color: #0a3037;
+  background: #a7ead9;
+}
+
+.sea-cover {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  min-height: min(880px, 100svh);
+  padding-top: clamp(8rem, 18svh, 13rem);
+  color: #fff;
+  background: #082d3d;
+}
+
+.sea-cover-photo {
+  object-fit: cover;
+  object-position: 65% 48%;
+  z-index: -2;
+}
+
+.sea-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #062637fa, #082d40da 44%, #092a3c19 90%),
+    linear-gradient(180deg, #041d32ac, transparent 36%, #041d3255);
+}
+
+.sea-cover-inner {
+  padding-bottom: clamp(2.5rem, 7vw, 6rem);
+}
+
+.sea-kicker {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  font: 650 .77rem/1.4 var(--font-body), sans-serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: #c7f3e5;
+}
+
+.sea-kicker::before {
+  content: "";
+  width: 2.4rem;
+  border-top: 2px solid;
+}
+
+.sea-title {
+  max-width: 15ch;
+  margin-block: .24em;
+  font-family: var(--font-heading), sans-serif;
+  font-size: clamp(2.9rem, 7vw, 6.6rem);
+  font-weight: 600;
+  line-height: 1.01;
+  letter-spacing: -.047em;
+  text-wrap: balance;
+}
+
+.sea-title em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #b1efdc;
+}
+
+.sea-intro {
+  max-width: 55ch;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.sea-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .85rem;
+  border: 1px solid #ffffff77;
+  border-radius: 3px;
+  background: #06263788;
+  font-weight: 600;
+}
+
+.sea-link:hover, .sea-link:focus-visible {
+  color: #08343a;
+  background: #c6f3e5;
+}
+
+.sea-partners {
+  background: #f3f7f5;
+  border-bottom: 1px solid #ccdcd7;
+}
+
+.sea-partner-row {
+  display: flex;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+  padding-block: .45rem;
+}
+
+.sea-partner-row img {
+  width: clamp(3.8rem, 8vw, 5.5rem);
+  height: 4.2rem;
+  object-fit: contain;
+}
+
+@media (max-width: 48rem) {
+  .sea-cover::before {
+    background: linear-gradient(100deg, #072838f5, #072838b5);
+  }
+}

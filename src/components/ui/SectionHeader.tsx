@@ -6,7 +6,7 @@ interface SectionHeaderProps {
 }
 
 export const SectionHeader = ({ label, title }: SectionHeaderProps) => (
-  <Box mb={{ base: 6, md: 10 }}>
+  <Box mb={{ base: 6, md: 10 }} borderTop="1px solid" borderColor="slate.300" pt={{ base: 4, md: 6 }}>
     <Text
       color="aqua.700"
       display="flex"
@@ -21,7 +21,7 @@ export const SectionHeader = ({ label, title }: SectionHeaderProps) => (
     >
       {label}
     </Text>
-    <Heading as="h2" size={{ base: "xl", md: "2xl" }} color="ocean.900" letterSpacing="-0.025em" textWrap="balance">
+    <Heading as="h2" fontSize="clamp(1.9rem, 3.6vw, 3.45rem)" lineHeight="1.12" maxW="32ch" color="ocean.900" letterSpacing="-0.035em" textWrap="balance">
       {title}
     </Heading>
   </Box>
