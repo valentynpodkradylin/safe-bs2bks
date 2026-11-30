@@ -22,7 +22,7 @@ export const Impact = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="impact" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="impact" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("impact.label")} title={t("impact.title")} />
       <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: 3, md: 6 }}>
         {impactKeys.map((impact) => (
@@ -39,7 +39,7 @@ export const Impact = () => {
                 color="aqua.600"
                 fontSize={{ base: "28px", md: "36px" }}
               />
-              <Heading size={{ base: "sm", md: "md" }}>
+              <Heading as="h3" size={{ base: "sm", md: "md" }}>
                 {t(`impact.items.${impact.key}.title`)}
               </Heading>
             </Flex>

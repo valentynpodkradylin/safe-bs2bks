@@ -39,7 +39,7 @@ export default function Home({
     currentLocale === "uk"
       ? "SAFE-BS2BKS, Балтійське море, Чорне море, затоплені боєприпаси, екологічна безпека, HELCOM, Україна"
       : "SAFE-BS2BKS, Baltic Sea, Black Sea, sea-dumped munitions, marine environmental security, HELCOM, Ukraine"
-  const ogImageUrl = `${siteUrl}/safe-bs2bks-logo-mini.png`
+  const ogImageUrl = `${siteUrl}/logos/safe-bs2bks-logo-mini.png`
   const isUk = currentLocale === "uk"
   const canonicalUrl = isUk ? `${siteUrl}/uk` : siteUrl
   const enUrl = siteUrl
@@ -59,8 +59,9 @@ export default function Home({
         <meta property="og:description" content={description} />
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:image" content={ogImageUrl} />
-        <meta property="og:image:width" content="897" />
-        <meta property="og:image:height" content="898" />
+        <meta property="og:image:width" content="1621" />
+        <meta property="og:image:height" content="1065" />
+        <meta name="twitter:card" content="summary" />
         <meta property="og:image:alt" content={title} />
         <meta property="og:locale" content={ogLocale} />
         <meta property="og:locale:alternate" content={alternateOgLocale} />

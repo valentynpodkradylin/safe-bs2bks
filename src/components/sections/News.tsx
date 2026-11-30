@@ -20,11 +20,11 @@ export const News = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="news" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="news" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("news.label")} title={t("news.title")} />
       <SimpleGrid columns={{ base: 1, lg: 3 }} gap={{ base: 8, lg: 6 }}>
         {newsItems.map((item) => (
-          <Box key={item.key} {...cardStyles} display={{ sm: "grid", lg: "block" }} gridTemplateColumns="2fr 3fr" gap={5}>
+          <Box as="article" key={item.key} {...cardStyles} display={{ sm: "grid", lg: "block" }} gridTemplateColumns="2fr 3fr" gap={5}>
             <Box position="relative" aspectRatio={1.65} borderRadius="md" overflow="hidden">
               <Image
                 src={item.image}
@@ -38,7 +38,7 @@ export const News = () => {
               <Text color="aqua.700" fontSize={{ base: "xs", md: "sm" }} fontWeight="semibold">
                 {t(`news.items.${item.key}.date`)}
               </Text>
-              <Heading size={{ base: "sm", md: "md" }} lineHeight="shorter">
+              <Heading as="h3" size={{ base: "sm", md: "md" }} lineHeight="shorter">
                 {t(`news.items.${item.key}.title`)}
               </Heading>
               <Text color="slate.600" fontSize={{ base: "sm", md: "md" }}>

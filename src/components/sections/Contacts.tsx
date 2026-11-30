@@ -6,7 +6,7 @@ export const Contacts = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="contacts">
+    <Box as="section" id="contacts">
       <SectionHeader label={t("contacts.label")} title={t("contacts.title")} />
       <Box
         bg="white"

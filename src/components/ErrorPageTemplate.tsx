@@ -59,6 +59,7 @@ export function ErrorPageTemplate({
       <Head>
         <title>{metaTitle ?? `${code} | SAFE-BS2BKS`}</title>
         <meta name="description" content={metaDescription ?? description} />
+        <meta name="robots" content="noindex" />
       </Head>
       <Box
         minH="100vh"
@@ -114,7 +115,7 @@ export function ErrorPageTemplate({
                       bg="whiteAlpha.500"
                       display={{ base: "none", md: "block" }}
                     />
-                    <Heading size="lg" maxW="lg">
+                    <Heading as="h1" size="lg" maxW="lg">
                       {title}
                     </Heading>
                   </Flex>
@@ -222,7 +223,7 @@ export function ErrorPageTemplate({
                     boxShadow="0 24px 50px rgba(9, 34, 52, 0.06)"
                     textAlign="left"
                   >
-                    <Heading size="md" mb={2}>
+                    <Heading as="h3" size="md" mb={2}>
                       {link.title}
                     </Heading>
                     <Text color="slate.600" mb={4}>

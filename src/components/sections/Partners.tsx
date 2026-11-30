@@ -104,7 +104,7 @@ export const Partners = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="partners" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="partners" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("partners.label")} title={t("partners.title")} />
       <SimpleGrid columns={{ base: 1, sm: 2, lg: 3 }} gap={{ base: 3, md: 6 }}>
         {partnerKeys.map((partner) => {
@@ -138,7 +138,7 @@ export const Partners = () => {
                   <PartnerLogo logo={partner.logo} name={name} />
                 </Box>
               </Flex>
-              <Heading size={{ base: "xs", md: "md" }} mb={0}>
+              <Heading as="h3" size={{ base: "xs", md: "md" }} mb={0}>
                 <LinkOverlay
                   as={NextLink}
                   href={partner.link}

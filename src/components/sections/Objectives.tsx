@@ -20,7 +20,7 @@ export const Objectives = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="objectives" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="objectives" mb={{ base: 10, md: 24 }}>
       <SectionHeader
         label={t("objectives.label")}
         title={t("objectives.title")}
@@ -34,7 +34,7 @@ export const Objectives = () => {
                 color="aqua.600"
                 fontSize={{ base: "32px", md: "40px" }}
               />
-              <Heading size={{ base: "sm", md: "md" }} lineHeight="shorter">
+              <Heading as="h3" size={{ base: "sm", md: "md" }} lineHeight="shorter">
                 {t(`objectives.items.${item.key}.title`)}
               </Heading>
             </Flex>

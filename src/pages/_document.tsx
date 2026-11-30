@@ -2,13 +2,12 @@ import { Head, Html, Main, NextScript } from "next/document"
 
 export default function Document() {
   return (
-    <Html lang="en" suppressHydrationWarning>
+    <Html suppressHydrationWarning>
       <Head>
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
         />
-        <meta name="robots" content="index, follow" />
         <meta name="theme-color" content="#0A2740" />
 
         <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />

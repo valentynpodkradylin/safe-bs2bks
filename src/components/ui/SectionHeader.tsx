@@ -21,7 +21,7 @@ export const SectionHeader = ({ label, title }: SectionHeaderProps) => (
     >
       {label}
     </Text>
-    <Heading size={{ base: "xl", md: "2xl" }} color="ocean.900" letterSpacing="-0.025em" textWrap="balance">
+    <Heading as="h2" size={{ base: "xl", md: "2xl" }} color="ocean.900" letterSpacing="-0.025em" textWrap="balance">
       {title}
     </Heading>
   </Box>

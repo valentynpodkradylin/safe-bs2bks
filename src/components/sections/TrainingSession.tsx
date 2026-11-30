@@ -16,7 +16,7 @@ export const TrainingSession = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="training-session" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="training-session" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("trainingSession.label")} title={t("trainingSession.title")} />
 
       <Box
@@ -84,7 +84,7 @@ export const TrainingSession = () => {
               p={{ base: 4, md: 5 }}
             >
               <Flex direction="column" gap={2}>
-                <Heading size={{ base: "sm", md: "sm" }} lineHeight="shorter">
+                <Heading as="h3" size={{ base: "sm", md: "sm" }} lineHeight="shorter">
                   {t(`trainingSession.speakers.${speaker.key}.name`)}
                 </Heading>
                 <Text color="aqua.700" fontSize={{ base: "xs", md: "sm" }} fontWeight="semibold">

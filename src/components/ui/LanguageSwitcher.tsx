@@ -1,13 +1,9 @@
+import NextLink from "next/link"
 import { useRouter } from "next/router"
 import { Button, HStack } from "@chakra-ui/react"
 
 export const LanguageSwitcher = () => {
-  const router = useRouter()
-  const { locale, pathname, asPath, query } = router
-
-  const changeLocale = (newLocale: string) => {
-    router.push({ pathname, query }, asPath, { locale: newLocale })
-  }
+  const { locale, pathname, asPath, query } = useRouter()
 
   return (
     <HStack gap={1}>
@@ -17,11 +13,11 @@ export const LanguageSwitcher = () => {
         bg={locale === "en" ? "whiteAlpha.200" : "transparent"}
         color="white"
         _hover={{ bg: "whiteAlpha.300" }}
-        onClick={() => changeLocale("en")}
+        asChild
         px={3}
         fontWeight={locale === "en" ? "bold" : "normal"}
       >
-        EN
+        <NextLink href={{ pathname, query }} as={asPath} locale="en" hrefLang="en">EN</NextLink>
       </Button>
       <Button
         size="sm"
@@ -29,11 +25,11 @@ export const LanguageSwitcher = () => {
         bg={locale === "uk" ? "whiteAlpha.200" : "transparent"}
         color="white"
         _hover={{ bg: "whiteAlpha.300" }}
-        onClick={() => changeLocale("uk")}
+        asChild
         px={3}
         fontWeight={locale === "uk" ? "bold" : "normal"}
       >
-        UA
+        <NextLink href={{ pathname, query }} as={asPath} locale="uk" hrefLang="uk">UA</NextLink>
       </Button>
     </HStack>
   )

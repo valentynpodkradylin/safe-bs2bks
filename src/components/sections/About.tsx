@@ -22,7 +22,7 @@ export const About = () => {
   const { t } = useTranslation("common")
 
   return (
-    <Box id="about" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="about" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("about.label")} title={t("about.title")} />
 
       <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: 4, md: 6 }}>
@@ -51,7 +51,7 @@ export const About = () => {
                   color="aqua.600"
                 />
               </Box>
-              <Heading size={{ base: "sm", md: "md" }} color="ocean.900">
+              <Heading as="h3" size={{ base: "sm", md: "md" }} color="ocean.900">
                 {t(`about.sections.${section.key}.title`)}
               </Heading>
             </Flex>

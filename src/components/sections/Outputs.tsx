@@ -22,7 +22,7 @@ export const Outputs = () => {
   };
 
   return (
-    <Box id="outputs" mb={{ base: 10, md: 24 }}>
+    <Box as="section" id="outputs" mb={{ base: 10, md: 24 }}>
       <SectionHeader label={t("outputs.label")} title={t("outputs.title")} />
       <SimpleGrid
         columns={{ base: 1, sm: 2, md: 3, xl: 5 }}
