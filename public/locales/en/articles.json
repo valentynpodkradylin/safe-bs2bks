@@ -1,19 +1,53 @@
 {
   "copenhagen-dialogue": [
-    "The event brought together Aarhus University, the Helsinki Commission (HELCOM), the Council of the Baltic Sea States (CBSS), the SAFE-BS2BKS and MUNI-RISK projects, as well as representatives of governmental authorities, international organisations, research institutions and expert communities from Ukraine and European countries.",
-    "Among the key Ukrainian speakers were Taras Vysotskyi and Oleg Bondarenko, Chairman of the Ukrainian Parliamentary Committee on Environmental Policy and Nature Management. Particular attention was given to the consequences of Russia’s military aggression for agriculture, natural resources, food security and Ukraine’s post-war recovery.",
-    "The scientific dimension of the discussion was represented by Ukrainian partners of the SAFE-BS2BKS project:",
+    "The event was jointly organised by the Helsinki Commission (HELCOM), the Council of the Baltic Sea States (CBSS) and Aarhus University, within the framework of the SAFE-BS2BKS and MUNI-RISK projects.",
+    "It brought together senior Ukrainian government and parliamentary representatives, scientists, representatives of European institutions and other public authorities, international organisations and expert communities. The event was also attended by ambassadors and senior diplomats representing EU Member States in the Baltic and Black Sea regions, highlighting the importance of regional cooperation in addressing the environmental and humanitarian consequences of the war in Ukraine.",
+    {
+      "heading": "Regional cooperation for environmental security and resilience"
+    },
+    "The event opened with welcoming remarks by Rüdiger Strempel, Executive Secretary of HELCOM, and Markus Helavuori, Deputy Director General of the CBSS Secretariat.",
+    "Both speakers subsequently contributed to the session on regional cooperation for environmental security and resilience.",
+    "Rüdiger Strempel presented the role of HELCOM in regional environmental security, drawing attention to the experience of Baltic Sea countries in addressing shared marine environmental challenges.",
+    "Markus Helavuori discussed cooperation for resilience in the Baltic Sea region, highlighting the importance of established regional networks and institutional partnerships.",
+    "Together, these contributions provided a broader regional perspective on the potential relevance of Baltic experience to environmental recovery and international cooperation in the Black Sea region.",
+    "The complementary roles of HELCOM and CBSS are particularly relevant to the two projects: MUNI-RISK develops approaches to assessing and managing environmental risks from submerged munitions in the Baltic Sea, while SAFE-BS2BKS supports the exchange and adaptation of Baltic knowledge and experience to the environmental challenges facing Ukraine and the Black Sea.",
+    {
+      "heading": "Ukrainian perspectives: Environmental damage, food security and reconstruction"
+    },
+    "The high-level Ukrainian contributions included Taras Vysotskyi, Minister of Agrarian Policy and Food of Ukraine, who addressed the consequences of the Russian war against Ukraine for agriculture, natural resources and food security.",
+    "Oleg Bondarenko, Member of the Verkhovna Rada of Ukraine and Chair of the Parliamentary Committee on Environmental Policy and Nature Management, discussed the legal and regulatory framework for environmental protection and natural resource management during wartime and post-war recovery.",
+    "Their contributions highlighted the importance of integrating environmental considerations into national recovery policies and ensuring that reconstruction addresses the long-term consequences of environmental damage.",
+    {
+      "heading": "Scientific evidence from Ukraine and the Baltic Sea"
+    },
+    "Ukrainian scientific partners of SAFE-BS2BKS presented research on the environmental consequences of the war:",
     [
-      "Institute of Climate-Smart Agriculture of the National Academy of Agrarian Sciences of Ukraine — Prof. Dr Oleksii Danchuk and Dr T. Zhygailo presented the impact of war and climate change on Ukraine’s agricultural potential and its implications for national and global food security.",
-      "Ukrainian Scientific Centre of Ecology of the Sea — Dr V. Komorin and Dr O. Storozhuk highlighted ecosystem risks in the Black Sea arising from multiple anthropogenic and wartime pressures.",
-      "Institute of Marine Biology of the National Academy of Sciences of Ukraine — Prof. Dr Yu. Kvach and Dr B. Hulak addressed the impact of sunken munitions on the Black Sea marine ecosystem."
+      "Ukrainian Scientific Centre of Ecology of the Sea: Dr Viktor Komorin and Dr O. Storozhuk addressed ecosystem risks in the Black Sea arising from multiple anthropogenic pressures and wartime impacts.",
+      "Institute of Climate-Smart Agriculture, National Academy of Agrarian Sciences of Ukraine: Prof. Dr Oleksii Danchuk and Dr T. Zhygailo examined the combined effects of war and climate change on agricultural potential and food security.",
+      "Institute of Marine Biology, National Academy of Sciences of Ukraine: Prof. Dr Yurii Kvach and Dr B. Hulak presented research on the environmental impacts of submerged munitions on the Black Sea marine ecosystem."
     ],
-    "Of particular relevance to the SAFE-BS2BKS project was the presentation by Prof. Dr Hans Sanderson from Aarhus University, dedicated to eight decades of experience with submerged munitions in the Baltic Sea and potential lessons for Ukraine.",
-    "The discussion also addressed the humanitarian consequences of ecosystem destruction, the needs of local communities, regional environmental security and the integration of environmental protection into Ukraine’s post-war reconstruction.",
-    "The participation of SAFE-BS2BKS partners in this high-level international dialogue marked an important step towards strengthening scientific and expert cooperation between the Baltic and Black Sea regions, disseminating Ukrainian research findings internationally, and developing joint approaches to assessing and mitigating war-related environmental risks.",
-    "The event concluded with a discussion on opportunities for continued cooperation between Ukraine, Denmark, Baltic Sea organisations and European partners.",
-    "The SAFE-BS2BKS project (Safe Actions for Environment — Baltic Solutions to the Black Sea) promotes knowledge transfer, international partnerships and the development of science-based solutions for environmental security, resilience and sustainable recovery in the Black Sea region.",
-    "The project is supported by the Council of the Baltic Sea States (CBSS)."
+    "A complementary Baltic perspective was provided by Prof. Dr Hans Sanderson of Aarhus University, whose presentation, “80 Years of Submerged Munitions in the Baltic Sea: Potential Lessons for Ukraine”, considered the relevance of decades of Baltic research and practical experience.",
+    "The humanitarian dimension was addressed through contributions by Prof. Dr Mykhailo Khvesyk, Mykhailo Malkov of FAO Ukraine, and Andrii Dobrovolskyi, Deputy Chairman of the Mykolaiv District Council, connecting environmental damage with community needs, territorial recovery and quality of life.",
+    {
+      "heading": "From scientific evidence to practical cooperation"
+    },
+    "The interactive discussion, “Rebuilding Ukraine: Environmental Protection as a Component of Reconstruction”, was moderated by Prof. Dr Andriy Grafov of HELCOM, the SAFE-BS2BKS coordinator.",
+    "The exchange brought together Ukrainian perspectives and experience from Baltic and European partners, focusing on how environmental evidence and international cooperation can support reconstruction decisions.",
+    "Three important messages were highlighted:",
+    [
+      "Environmental protection should be integrated into reconstruction from the outset. Decisions on restoring agricultural land, water supplies, infrastructure and coastal areas need reliable environmental evidence and consideration of the needs of affected communities, particularly while investment priorities and project designs can still be influenced.",
+      "Long-term monitoring and scientific capacity are essential. Wartime damage interacts with historical pollution, ecosystem degradation and climate-related pressures. Sustained monitoring and scientific cooperation are needed to distinguish these effects, assess recovery and inform decisions over time.",
+      "International cooperation should respond to priorities identified in Ukraine. Experience gained through Baltic regional cooperation, including environmental assessment, monitoring and submerged munitions risk management, can provide valuable approaches. However, their application in the Black Sea requires adaptation to local environmental conditions, institutional arrangements and security constraints."
+    ],
+    "Potential areas for follow-up include joint examination of environmental risk assessment approaches using the Odesa Bay case and cooperation between scientists, local authorities and communities on specific reconstruction decisions.",
+    {
+      "heading": "Continuing Baltic–Black Sea cooperation"
+    },
+    "The Copenhagen dialogue reinforced the importance of connecting scientific research with policy development, regional institutions and the practical needs of communities affected by the war.",
+    "Through SAFE-BS2BKS and MUNI-RISK, the participating institutions have opportunities to strengthen knowledge exchange between the Baltic and Black Sea regions, develop practical approaches to environmental risk assessment and support informed environmental recovery.",
+    "The event also demonstrated the value of the established regional cooperation networks of HELCOM and CBSS as platforms for dialogue, exchange of experience and the development of further partnerships involving Ukraine and European institutions.",
+    "SAFE-BS2BKS (Safe Actions for Environment – Baltic Solutions to the Black Sea) promotes knowledge transfer, scientific cooperation and the development of approaches supporting environmental security, resilience and sustainable recovery in the Black Sea region. The project is supported by the Council of the Baltic Sea States.",
+    "MUNI-RISK, co-funded by the European Union, addresses the environmental risks associated with submerged munitions in the Baltic Sea and develops scientific and cooperative approaches to risk assessment, prioritisation and decision-making."
   ],
   "muni-risk-workshop": [
     "The SAFE-BS2BKS project was presented by HELCOM during the opening session, highlighting the importance of strengthening cooperation between the Baltic and Black Sea regions and transferring European experience in addressing environmental risks associated with submerged munitions.",

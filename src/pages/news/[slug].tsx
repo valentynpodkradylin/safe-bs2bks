@@ -15,7 +15,7 @@ export default function NewsArticle({ event, locale }: Props) {
   const { slug, photos, count, size } = event
   const title = t(`news.${slug}.title`)
   const lead = t(`news.${slug}.lead`)
-  const paragraphs = t(slug, { ns: "articles", returnObjects: true }) as (string | string[])[]
+  const paragraphs = t(slug, { ns: "articles", returnObjects: true }) as (string | string[] | { heading: string })[]
   const path = `/news/${slug}`
   const origin = "https://safe-bs2bks.vercel.app"
   const canonical = origin + (locale === "uk" ? "/uk" : "") + path
@@ -45,14 +45,18 @@ export default function NewsArticle({ event, locale }: Props) {
             <Text fontWeight="semibold" color="aqua.700">{t(`news.${slug}.date`)}</Text>
             <Heading as="h1" fontFamily="Georgia, serif" fontWeight="normal" fontSize="clamp(2.2rem, 4.8vw, 4.4rem)" letterSpacing="-0.035em" lineHeight="1.06" textWrap="balance">{title}</Heading>
             <Text fontSize={{ base: "lg", md: "xl" }} fontWeight="medium" borderInlineStart="3px solid" borderColor="aqua.600" ps={4} my={2}>{lead}</Text>
-            {paragraphs.map((block, i) => typeof block === "string" ? <Text key={i}>{block}</Text> : (
-              <Box as="ul" key={i} ps={8} pe={4} py={3} bg="#edf4f0" listStyleType="disc">
-                {block.map(item => {
-                  const separator = item.indexOf(" — ")
-                  return <Box as="li" key={item} my={2}>{separator < 0 ? item : <><strong>{item.slice(0, separator)}</strong>{item.slice(separator)}</>}</Box>
-                })}
-              </Box>
-            ))}
+            {paragraphs.map((block, i) => {
+              if (typeof block === "string") return <Text key={i}>{block}</Text>
+              if (!Array.isArray(block)) return <Heading as="h2" key={i} size="xl" mt={4}>{block.heading}</Heading>
+              return (
+                <Box as="ul" key={i} ps={8} pe={4} py={3} bg="#edf4f0" listStyleType="disc">
+                  {block.map(item => {
+                    const separator = item.indexOf(" — ")
+                    return <Box as="li" key={item} my={2}>{separator < 0 ? item : <><strong>{item.slice(0, separator)}</strong>{item.slice(separator)}</>}</Box>
+                  })}
+                </Box>
+              )
+            })}
           </Stack>
           <Heading as="h2" mt={10} mb={4}>{t("news.gallery")}</Heading>
           <SimpleGrid columns={{ base: 2, md: 3 }} gap={3}>
